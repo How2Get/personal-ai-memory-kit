@@ -1,0 +1,3 @@
+# 复制到你的私有工作区并改名为 .gitignore，防止把真实记忆误推到公开仓库
+MEMORY.md
+memory/
